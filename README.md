@@ -394,5 +394,3 @@ npm run typecheck
 | **LangGraph** | 상태 관리, 중단·재개, 사람의 개입 | 전체 실행 흐름을 `StateGraph`로 구성. `interrupt()`로 계획·도구·최종 승인 지점에서 멈추고, SQLite 체크포인트로 일시정지·재개·실패 단계 재시도·서버 재시작 복구 — [engine/graph.py](backend/newteam/engine/graph.py), [engine/runner.py](backend/newteam/engine/runner.py) |
 
 ---
-
-> 공통 작성 가이드: [Vault README 표준](https://github.com/beang66/Vault/blob/main/wiki/concepts/GitHub%20README%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%E2%80%94%20%EC%A0%9C%ED%92%88%C2%B7%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%C2%B7%EA%B2%80%EC%A6%9D.md). '확인 필요'는 구현 완료가 아닙니다.
