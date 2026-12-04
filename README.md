@@ -1,6 +1,3 @@
-# NewTeams Studio
-## 0. 30초 요약·실행 상태
-
 <div align="center">
   <h1 align="center">
     NewTeams Studio
